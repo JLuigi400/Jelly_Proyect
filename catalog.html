@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo | Gelatinas Gourmet MX/USA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio / Home</a></li>
+      <li><a href="catalog.html">Catálogo / Catalog</a></li>
+      <li><a href="shipping.html">Envíos / Shipping</a></li>
+      <li><a href="contact.html">Contacto / Contact</a></li>
+    </ul>
+    <div class="lang-switch">
+      <button id="es-btn">ES</button>
+      <button id="en-btn">EN</button>
+    </div>
+  </nav>
+  <main>
+    <h1>Catálogo / Catalog</h1>
+    <div class="filters">
+      <label>Tipo / Type:
+        <select id="type-filter">
+          <option value="all">Todos / All</option>
+          <option value="leche">Leche / Milk</option>
+          <option value="agua">Agua / Water</option>
+        </select>
+      </label>
+      <label>Región / Region:
+        <select id="region-filter">
+          <option value="all">Todas / All</option>
+          <option value="mexico">México</option>
+          <option value="usa">USA</option>
+        </select>
+      </label>
+    </div>
+    <div class="catalog-grid" id="catalog-list">
+      <div class="product" data-type="leche" data-region="mexico">
+        <img src="img/GelatinaFresa.jpg" alt="Gelatina de Fresa Leche">
+        <h3>Gelatina de Fresa</h3>
+        <p>Tipo: Leche / Milk</p>
+        <p>Región: México</p>
+      </div>
+      <div class="product" data-type="agua" data-region="mexico">
+        <img src="img/GelatinaUva.jpg" alt="Gelatina de Uva Agua">
+        <h3>Gelatina de Uva</h3>
+        <p>Tipo: Agua / Water</p>
+        <p>Región: México</p>
+      </div>
+      <div class="product" data-type="leche" data-region="usa">
+        <img src="img/GelatinaMango.jpg" alt="Gelatina de Mango Leche">
+        <h3>Gelatina de Mango</h3>
+        <p>Tipo: Leche / Milk</p>
+        <p>Región: USA</p>
+      </div>
+      <div class="product" data-type="agua" data-region="usa">
+        <img src="img/GelatinaLimon.jpg" alt="Gelatina de Limón Agua">
+        <h3>Gelatina de Limón</h3>
+        <p>Tipo: Agua / Water</p>
+        <p>Región: USA</p>
+      </div>
+      <div class="product" data-type="leche" data-region="mexico">
+        <img src="img/GelatinaCoco.jpg" alt="Gelatina de Coco Leche">
+        <h3>Gelatina de Coco</h3>
+        <p>Tipo: Leche / Milk</p>
+        <p>Región: México</p>
+      </div>
+      <div class="product" data-type="agua" data-region="mexico">
+        <img src="img/GelatinaPina.jpg" alt="Gelatina de Piña Agua">
+        <h3>Gelatina de Piña</h3>
+        <p>Tipo: Agua / Water</p>
+        <p>Región: México</p>
+      </div>
+      <div class="product" data-type="leche" data-region="usa">
+        <img src="img/GelatinaCajeta.jpg" alt="Gelatina de Cajeta Leche">
+        <h3>Gelatina de Cajeta</h3>
+        <p>Tipo: Leche / Milk</p>
+        <p>Región: USA</p>
+      </div>
+      <div class="product" data-type="agua" data-region="usa">
+        <img src="img/GelatinaNaranja.jpg" alt="Gelatina de Naranja Agua">
+        <h3>Gelatina de Naranja</h3>
+        <p>Tipo: Agua / Water</p>
+        <p>Región: USA</p>
+      </div>
+      <div class="product" data-type="leche" data-region="mexico">
+        <img src="img/GelatinaChocolate.jpg" alt="Gelatina de Chocolate Leche">
+        <h3>Gelatina de Chocolate</h3>
+        <p>Tipo: Leche / Milk</p>
+        <p>Región: México</p>
+      </div>
+      <div class="product" data-type="agua" data-region="mexico">
+        <img src="img/GelatinaManzana.jpg" alt="Gelatina de Manzana Agua">
+        <h3>Gelatina de Manzana</h3>
+        <p>Tipo: Agua / Water</p>
+        <p>Región: México</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Gelatinas Gourmet MX/USA</p>
+  </footer>
+  <script src="modal.js"></script>
+  <script src="filter.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
